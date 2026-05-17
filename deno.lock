@@ -1,0 +1,82 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@cliffy/command@1": "1.1.0",
+    "jsr:@cliffy/flags@1.1.0": "1.1.0",
+    "jsr:@cliffy/internal@1.1.0": "1.1.0",
+    "jsr:@cliffy/table@1.1.0": "1.1.0",
+    "jsr:@std/fmt@^1.0.9": "1.0.10",
+    "jsr:@std/text@^1.0.17": "1.0.18",
+    "npm:@rookie-rs/api@0.5.6": "0.5.6"
+  },
+  "jsr": {
+    "@cliffy/command@1.1.0": {
+      "integrity": "963019e2aa13272195b79256a7d8e0f2c60ba8c1b733e023f0aa241b4de87bf7",
+      "dependencies": [
+        "jsr:@cliffy/flags",
+        "jsr:@cliffy/internal",
+        "jsr:@cliffy/table",
+        "jsr:@std/fmt",
+        "jsr:@std/text"
+      ]
+    },
+    "@cliffy/flags@1.1.0": {
+      "integrity": "da161133ea19997d42ae5833226485a8e7598cf82b86d7c1a2ea10e974ecf21c",
+      "dependencies": [
+        "jsr:@cliffy/internal",
+        "jsr:@std/text"
+      ]
+    },
+    "@cliffy/internal@1.1.0": {
+      "integrity": "433dd7755680d0da6b0a6186694327f6fd8e80807be314cf4bb06270bab28023"
+    },
+    "@cliffy/table@1.1.0": {
+      "integrity": "6579680c9900628ccd0e05272e89ae483391d74a4f1dfe7c55c919e8a7320bcd",
+      "dependencies": [
+        "jsr:@std/fmt"
+      ]
+    },
+    "@std/fmt@1.0.10": {
+      "integrity": "90dfba288802ac6de82fb31d0917eb9e4450b9925b954d5e51fc29ac07419db5"
+    },
+    "@std/text@1.0.18": {
+      "integrity": "d199e516f80599813c64fd4aee5b8f26f6f7d1e1434c88fd153aeea6fea6a9b9"
+    }
+  },
+  "npm": {
+    "@rookie-rs/api-darwin-arm64@0.5.6": {
+      "integrity": "sha512-kXIHa/TyumgTaLgvrbj3faN5o436Dfsko1mrWoB7Rl7uaREU/0hb5kY39fk7BYwcqDti0nFiE/NzPUiZEKkI/Q==",
+      "os": ["darwin"],
+      "cpu": ["arm64"]
+    },
+    "@rookie-rs/api-darwin-x64@0.5.6": {
+      "integrity": "sha512-+96g9UQiDhe2APSoWA/LZE4GXPtK8yIkN8gYAniVAhJdG9JEw28l1Gw9f6esW+NpTHSsP1dEdEk9efjmcWfmuQ==",
+      "os": ["darwin"],
+      "cpu": ["x64"]
+    },
+    "@rookie-rs/api-linux-x64-gnu@0.5.6": {
+      "integrity": "sha512-AAUQf7dZzFFc4JDa8duIusU/2PfhQSq3o8qX8JZCg49uUCL87shoLhJDjOUcY7i0DdYr1U2u0HfbAVihM/rv7g==",
+      "os": ["linux"],
+      "cpu": ["x64"]
+    },
+    "@rookie-rs/api-win32-x64-msvc@0.5.6": {
+      "integrity": "sha512-i+6y3goDSU0lZ6wTwDkv57O2VRyJIHRwOYxntMcDcw0Ttk21P6KBzQ1fYaz33WGJxzYlWsfDtfC0e0ezCaQEOQ==",
+      "os": ["win32"],
+      "cpu": ["x64"]
+    },
+    "@rookie-rs/api@0.5.6": {
+      "integrity": "sha512-0F4VmXxbrITSkbgQJSbSGHXTCUR+lPvwj1p70KS/gdtc53oXiGfPq6S/VfI26nFWENMujmRBl6GTfK+19AJxIw==",
+      "optionalDependencies": [
+        "@rookie-rs/api-darwin-arm64",
+        "@rookie-rs/api-darwin-x64",
+        "@rookie-rs/api-linux-x64-gnu",
+        "@rookie-rs/api-win32-x64-msvc"
+      ]
+    }
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@cliffy/command@1"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+.agents/
+.playwright-cli/
+bin/
+downloads/
+*.log
+skills-lock.json
